@@ -1,16 +1,18 @@
-# Brain Wars — Privacy Policy
+# Brain Wars - Privacy Policy
 
-*Effective date: 9 December 2026*
+*Effective date: 14 December 2026*
 
 Brain Wars ("the app", package `com.demilab.brainwars`) is published on Google Play by Roman Bugaian. This policy explains what data the app handles.
 
 ## Data the app keeps on your device
 
-The app saves your best score, the number of games you have played and whether sound is on. This data stays on your device. It is not sent to us. Uninstalling the app or clearing its data deletes it.
+The app saves your best score, the number of games you have played, your 30-day practice history, and your preferences (sound, daily reminder, theme, and usage statistics toggle). This data stays on your device. Uninstalling the app or clearing its data deletes it.
 
 ## Data we collect
 
-None. The app has no ads, no analytics, no crash reporting of its own and no servers of ours that it talks to.
+The app uses Google Analytics (Firebase Analytics) to collect anonymous usage and gameplay behaviour data, such as screens visited, game modes played, scores, accuracy, answer speeds, hint usage, streaks, and in-app settings changes. We use this data to balance difficulty and improve features.
+
+Analytics does not collect your name, email address, or other directly identifying personal information, and the app has no ads. Google processes analytics data under the [Google Privacy Policy](https://policies.google.com/privacy). You can turn off analytics collection at any time using the **Usage statistics** toggle in the app menu.
 
 ## Google Play Games
 
@@ -34,19 +36,21 @@ If this policy changes, the new version will be published at this address with a
 
 ---
 
-# Brain Wars — Политика конфиденциальности
+# Brain Wars - Политика конфиденциальности
 
-*Действует с 9 декабря 2026 года*
+*Действует с 14 декабря 2026 года*
 
 Приложение Brain Wars (пакет `com.demilab.brainwars`) опубликовано в Google Play разработчиком Roman Bugaian. Здесь описано, какие данные оно обрабатывает.
 
 ## Что хранится на устройстве
 
-Приложение сохраняет ваш рекорд, число сыгранных игр и настройку звука. Эти данные остаются на устройстве и нам не передаются. Они удаляются вместе с приложением или при очистке его данных.
+Приложение сохраняет ваш рекорд, число сыгранных игр, историю за последние 30 дней и настройки (звук, напоминание, тему и переключатель статистики). Эти данные остаются на устройстве. Они удаляются вместе с приложением или при очистке его данных.
 
 ## Что собираем мы
 
-Ничего. В приложении нет рекламы, аналитики, собственного сбора отчётов об ошибках и нет наших серверов, с которыми оно связывается.
+Приложение использует Google Аналитику (Firebase Analytics) для сбора обезличенных данных об использовании и игровом поведении: посещённых экранов, режимов игры, результатов, точности, скорости ответов, использования подсказок, серий и изменений настроек. Эти данные помогают нам балансировать сложность и улучшать функции приложения.
+
+Аналитика не собирает ваше имя, адрес электронной почты или другую напрямую идентифицирующую информацию, а рекламы в приложении нет. Google обрабатывает данные аналитики в соответствии с [Политикой конфиденциальности Google](https://policies.google.com/privacy). Вы можете в любой момент отключить сбор статистики с помощью переключателя **Статистика использования** в меню приложения.
 
 ## Google Play Игры
 
