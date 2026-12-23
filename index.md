@@ -1,8 +1,8 @@
 # Brain Wars - Privacy Policy
 
-*Effective date: 15 December 2026*
+*Effective date: 23 December 2026*
 
-Brain Wars ("the app", package `com.demilab.brainwars`) is published on Google Play by Roman Bugaian. This policy explains what data the app handles.
+Brain Wars ("the app", package `com.demilab.brainwars`) is published on Google Play by Igor Samotiuc. This policy explains what data the app handles.
 
 ## Data the app keeps on your device
 
@@ -38,9 +38,9 @@ If this policy changes, the new version will be published at this address with a
 
 # Brain Wars - Политика конфиденциальности
 
-*Действует с 15 декабря 2026 года*
+*Действует с 23 декабря 2026 года*
 
-Приложение Brain Wars (пакет `com.demilab.brainwars`) опубликовано в Google Play разработчиком Roman Bugaian. Здесь описано, какие данные оно обрабатывает.
+Приложение Brain Wars (пакет `com.demilab.brainwars`) опубликовано в Google Play разработчиком Igor Samotiuc. Здесь описано, какие данные оно обрабатывает.
 
 ## Что хранится на устройстве
 
