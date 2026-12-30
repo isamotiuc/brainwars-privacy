@@ -1,6 +1,6 @@
 # Brain Wars - Privacy Policy
 
-*Effective date: 23 December 2026*
+*Effective date: 30 December 2026*
 
 Brain Wars ("the app", package `com.demilab.brainwars`) is published on Google Play by Igor Samotiuc. This policy explains what data the app handles.
 
@@ -10,7 +10,9 @@ The app saves your best score, the number of games you have played, your 30-day 
 
 ## Data we collect
 
-The app uses Google Analytics (Firebase Analytics) to collect anonymous usage and gameplay behaviour data, such as screens visited, game modes played, scores, accuracy, answer speeds, hint usage, streaks, and in-app settings changes. We use this data to balance difficulty and improve features.
+The app uses Google Analytics (Firebase Analytics) to collect anonymous usage and gameplay behaviour data, such as screens visited, game modes played, scores, accuracy, answer speeds, hint usage, streaks, and in-app settings changes. We use this data to balance difficulty, improve features, and measure how well our own ads for the app work.
+
+We advertise the app through Google Ads. Our Analytics is linked to our Google Ads account, so if you installed the app from one of our ads, Google Ads can count that the app was opened for the first time. We do not use this to show you personalised ads, and the app does not collect the Advertising ID.
 
 Analytics does not collect your name, email address, or other directly identifying personal information, and the app has no ads. Google processes analytics data under the [Google Privacy Policy](https://policies.google.com/privacy). Analytics collection is always on while you use the app and cannot be turned off inside it; uninstalling the app stops it.
 
@@ -38,7 +40,7 @@ If this policy changes, the new version will be published at this address with a
 
 # Brain Wars - Политика конфиденциальности
 
-*Действует с 23 декабря 2026 года*
+*Действует с 30 декабря 2026 года*
 
 Приложение Brain Wars (пакет `com.demilab.brainwars`) опубликовано в Google Play разработчиком Igor Samotiuc. Здесь описано, какие данные оно обрабатывает.
 
@@ -48,7 +50,9 @@ If this policy changes, the new version will be published at this address with a
 
 ## Что собираем мы
 
-Приложение использует Google Аналитику (Firebase Analytics) для сбора обезличенных данных об использовании и игровом поведении: посещённых экранов, режимов игры, результатов, точности, скорости ответов, использования подсказок, серий и изменений настроек. Эти данные помогают нам балансировать сложность и улучшать функции приложения.
+Приложение использует Google Аналитику (Firebase Analytics) для сбора обезличенных данных об использовании и игровом поведении: посещённых экранов, режимов игры, результатов, точности, скорости ответов, использования подсказок, серий и изменений настроек. Эти данные помогают нам балансировать сложность, улучшать функции приложения и оценивать, как работает наша реклама самого приложения.
+
+Мы рекламируем приложение через Google Рекламу. Наша Аналитика связана с нашим аккаунтом Google Рекламы, поэтому, если вы установили приложение по нашему объявлению, Google Реклама может засчитать его первое открытие. Мы не используем это для показа вам персонализированной рекламы, а рекламный идентификатор приложение не собирает.
 
 Аналитика не собирает ваше имя, адрес электронной почты или другую напрямую идентифицирующую информацию, а рекламы в приложении нет. Google обрабатывает данные аналитики в соответствии с [Политикой конфиденциальности Google](https://policies.google.com/privacy). Сбор статистики работает всегда, пока вы пользуетесь приложением, и в самом приложении не отключается; он прекращается после удаления приложения.
 
