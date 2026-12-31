@@ -1,6 +1,6 @@
 # Brain Wars - Privacy Policy
 
-*Effective date: 30 December 2026*
+*Effective date: 31 December 2026*
 
 Brain Wars ("the app", package `com.demilab.brainwars`) is published on Google Play by Igor Samotiuc. This policy explains what data the app handles.
 
@@ -11,6 +11,8 @@ The app saves your best score, the number of games you have played, your 30-day 
 ## Data we collect
 
 The app uses Google Analytics (Firebase Analytics) to collect anonymous usage and gameplay behaviour data, such as screens visited, game modes played, scores, accuracy, answer speeds, hint usage, streaks, and in-app settings changes. We use this data to balance difficulty, improve features, and measure how well our own ads for the app work.
+
+If the app crashes or stops responding, the next time it starts it also sends the technical reason through Google Analytics: the type of error, its message, the version of the app and the place in our code. This contains nothing about you, and we use it only to find and fix the fault.
 
 We advertise the app through Google Ads. Our Analytics is linked to our Google Ads account, so if you installed the app from one of our ads, Google Ads can count that the app was opened for the first time. We do not use this to show you personalised ads, and the app does not collect the Advertising ID.
 
@@ -40,7 +42,7 @@ If this policy changes, the new version will be published at this address with a
 
 # Brain Wars - Политика конфиденциальности
 
-*Действует с 30 декабря 2026 года*
+*Действует с 31 декабря 2026 года*
 
 Приложение Brain Wars (пакет `com.demilab.brainwars`) опубликовано в Google Play разработчиком Igor Samotiuc. Здесь описано, какие данные оно обрабатывает.
 
@@ -51,6 +53,8 @@ If this policy changes, the new version will be published at this address with a
 ## Что собираем мы
 
 Приложение использует Google Аналитику (Firebase Analytics) для сбора обезличенных данных об использовании и игровом поведении: посещённых экранов, режимов игры, результатов, точности, скорости ответов, использования подсказок, серий и изменений настроек. Эти данные помогают нам балансировать сложность, улучшать функции приложения и оценивать, как работает наша реклама самого приложения.
+
+Если приложение упало или перестало отвечать, при следующем запуске оно отправляет через Google Аналитику и техническую причину: вид ошибки, её текст, версию приложения и место в нашем коде. Сведений о вас там нет, и нужно это только для того, чтобы найти и исправить ошибку.
 
 Мы рекламируем приложение через Google Рекламу. Наша Аналитика связана с нашим аккаунтом Google Рекламы, поэтому, если вы установили приложение по нашему объявлению, Google Реклама может засчитать его первое открытие. Мы не используем это для показа вам персонализированной рекламы, а рекламный идентификатор приложение не собирает.
 
